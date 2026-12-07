@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0002-8576-8777",
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "works": [
     {
       "doi": "10.1038/s41929-026-01576-x",
@@ -21,7 +21,7 @@
         "Rebecca Buller"
       ],
       "me": 4,
-      "citations": 5,
+      "citations": 6,
       "oaUrl": "https://www.nature.com/articles/s41929-026-01576-x.pdf",
       "url": "https://doi.org/10.1038/s41929-026-01576-x",
       "preprint": null,
@@ -41,10 +41,10 @@
         "Astrid Bruckmann",
         "Caroline Hiefinger",
         "Sílvia Osuna",
-        "Andrea Hupfeld"
+        "Andrea C. Kneuttinger"
       ],
       "me": 2,
-      "citations": 1,
+      "citations": 2,
       "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/anie.202518896",
       "url": "https://doi.org/10.1002/anie.202518896",
       "preprint": "https://doi.org/10.1101/2025.08.25.672088",
@@ -64,7 +64,7 @@
         "Rebecca Buller"
       ],
       "me": 2,
-      "citations": 4,
+      "citations": 5,
       "oaUrl": "https://doi.org/10.1016/j.cbpa.2026.102697",
       "url": "https://doi.org/10.1016/j.cbpa.2026.102697",
       "preprint": null,
@@ -84,7 +84,7 @@
         "Anett Schallmey"
       ],
       "me": 1,
-      "citations": 14,
+      "citations": 15,
       "oaUrl": "https://doi.org/10.1021/acscatal.5c00819",
       "url": "https://doi.org/10.1021/acscatal.5c00819",
       "preprint": "https://doi.org/10.26434/chemrxiv-2024-cw4cm",
@@ -106,7 +106,7 @@
         "Anett Schallmey"
       ],
       "me": 2,
-      "citations": 10,
+      "citations": 12,
       "oaUrl": "https://doi.org/10.1021/acscatal.4c04815",
       "url": "https://doi.org/10.1021/acscatal.4c04815",
       "preprint": "https://doi.org/10.26434/chemrxiv-2024-xm0td",
@@ -169,7 +169,7 @@
         "Anett Schallmey"
       ],
       "me": 2,
-      "citations": 12,
+      "citations": 13,
       "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/febs.15777",
       "url": "https://doi.org/10.1111/febs.15777",
       "preprint": null,
@@ -210,7 +210,7 @@
         "Sílvia Osuna"
       ],
       "me": 0,
-      "citations": 17,
+      "citations": 18,
       "oaUrl": "https://www.mdpi.com/2073-4344/10/12/1403/pdf?version=1606898032",
       "url": "https://doi.org/10.3390/catal10121403",
       "preprint": null,
@@ -235,7 +235,7 @@
         "Samuel Sánchez"
       ],
       "me": 2,
-      "citations": 110,
+      "citations": 111,
       "oaUrl": "http://riull.ull.es/xmlui/handle/915/46583",
       "url": "https://doi.org/10.1002/anie.202008339",
       "preprint": null,
