@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0002-8576-8777",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "works": [
     {
       "doi": "10.1038/s41929-026-01576-x",
@@ -65,7 +65,7 @@
       ],
       "me": 2,
       "citations": 5,
-      "oaUrl": "https://doi.org/10.1016/j.cbpa.2026.102697",
+      "oaUrl": "https://www.sciencedirect.com/science/article/pii/S1367593126000463/pdf",
       "url": "https://doi.org/10.1016/j.cbpa.2026.102697",
       "preprint": null,
       "kind": "review"
@@ -210,7 +210,7 @@
         "Sílvia Osuna"
       ],
       "me": 0,
-      "citations": 18,
+      "citations": 17,
       "oaUrl": "https://www.mdpi.com/2073-4344/10/12/1403/pdf?version=1606898032",
       "url": "https://doi.org/10.3390/catal10121403",
       "preprint": null,
